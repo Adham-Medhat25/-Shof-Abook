@@ -17,7 +17,7 @@
 - Mohamed Osama Mohamed Mahmoud : AI Film producer
 - Youssef Mohamed Masoud Mohamed : AI Film producer
 - Shahd Nagy Muhammed Nagy : AI Film producer
-- Ahmed Salah Mohammed Abokoura : AI Film producer
+- Ahmed Salah Mohammed Abokoura 
 
   
 المحاضر : إيهاب عبيد
