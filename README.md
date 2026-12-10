@@ -22,7 +22,7 @@ Work Plan :
 - Edited the video.
 
 
-  Team Members:
+Team Members:
 - Adham Medhat Abdelsalam Mohamed : Team Leader | AI Film producer | Video Editor
 - Mohamed Osama Mohamed Mahmoud : AI Film producer | Film Script Writer
 - Youssef Mohamed Masoud Mohamed : AI Film producer | Graphic Designer
