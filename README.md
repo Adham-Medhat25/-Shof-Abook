@@ -40,6 +40,7 @@ KPIs :
 - Audio Quality	
 - Final Film Quality
 
-  - Instructor : Ehab Ebaid
+
+ - Instructor : Ehab Ebaid
 
 Drive Link : https://drive.google.com/drive/folders/1jwnJXu6nRt0ADGW6nrNGe3bDhEdbswER?usp=drive_link
