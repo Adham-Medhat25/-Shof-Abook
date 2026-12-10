@@ -1,4 +1,7 @@
 # -Shof-Abook
+Project Name : Shof Abook
+
+Project Idea :
 الفيلم بيسلط الضوء على معنى التضحية والحب غير المشروط، من خلال حكايات لآباء من عالم الحيوانات، بيقدموا كل يوم تضحيات كبيرة علشان يضمنوا حياة أفضل وأمان لأولادهم، حتى لو كان ده على حساب راحتهم وصحتهم وحياتهم.
 
 الفكرة إن الأب مش دايمًا بيعبّر عن حبه بالكلام، لكنه بيظهر في تصرفاته وتضحياته اليومية؛ بيتعب علشان أولاده يرتاحوا، ويجوع علشان هم يشبعوا، ويتحمل البرد والخوف والألم علشان يحميهم.
@@ -11,15 +14,32 @@
 
 يمكن تكون اتعودت على كل حاجة أبوك بيعملها علشانك، لدرجة إنك نسيت إنها في الأصل تضحية. شوف أبوك... وقوله شكرًا، النهارده.
 
+Work Plan : 
+- Got the script.
+- Generated the images using Google Flow.
+- Generated the videos using Google Flow.
+- Got the suitable music effects.
+- Edited the video.
 
-- Adham Medhat Abdelsalam Mohamed : Team Leader / AI Film producer
+
+  Team Members:
+- Adham Medhat Abdelsalam Mohamed : Team Leader | AI Film producer | Video Editor
 - Abdurhaman mohamed fawzy Ayed : AI Film producer
-- Mohamed Osama Mohamed Mahmoud : AI Film producer
-- Youssef Mohamed Masoud Mohamed : AI Film producer
-- Shahd Nagy Muhammed Nagy : AI Film producer
+- Mohamed Osama Mohamed Mahmoud : AI Film producer | Film Script Writer
+- Youssef Mohamed Masoud Mohamed : AI Film producer | Graphic Designer
+- Shahd Nagy Muhammed Nagy : AI Film producer | Voice Over Script Writer
 - Ahmed Salah Mohammed Abokoura 
 
-  
-المحاضر : إيهاب عبيد
+
+KPIs :
+- Character Consistency	
+- Visual Quality
+- Storytelling
+- Emotional Impact
+- Production Efficiency	
+- Audio Quality	
+- Final Film Quality
+
+  - Instructor : Ehab Ebaid
 
 Drive Link : https://drive.google.com/drive/folders/1jwnJXu6nRt0ADGW6nrNGe3bDhEdbswER?usp=drive_link
