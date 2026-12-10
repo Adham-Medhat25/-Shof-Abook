@@ -24,10 +24,10 @@ Work Plan :
 
   Team Members:
 - Adham Medhat Abdelsalam Mohamed : Team Leader | AI Film producer | Video Editor
-- Abdurhaman mohamed fawzy Ayed : AI Film producer
 - Mohamed Osama Mohamed Mahmoud : AI Film producer | Film Script Writer
 - Youssef Mohamed Masoud Mohamed : AI Film producer | Graphic Designer
 - Shahd Nagy Muhammed Nagy : AI Film producer | Voice Over Script Writer
+- Abdurhaman mohamed fawzy Ayed : AI Film producer
 - Ahmed Salah Mohammed Abokoura 
 
 
