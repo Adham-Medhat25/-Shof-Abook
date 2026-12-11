@@ -2,17 +2,19 @@
 Project Name : Shof Abook
 
 Project Idea :
-الفيلم بيسلط الضوء على معنى التضحية والحب غير المشروط، من خلال حكايات لآباء من عالم الحيوانات، بيقدموا كل يوم تضحيات كبيرة علشان يضمنوا حياة أفضل وأمان لأولادهم، حتى لو كان ده على حساب راحتهم وصحتهم وحياتهم.
+The film highlights the meaning of sacrifice and unconditional love through a series of stories about animal fathers who make great sacrifices every day to ensure a better and safer life for their children, even at the expense of their own comfort, health, and well-being.
 
-الفكرة إن الأب مش دايمًا بيعبّر عن حبه بالكلام، لكنه بيظهر في تصرفاته وتضحياته اليومية؛ بيتعب علشان أولاده يرتاحوا، ويجوع علشان هم يشبعوا، ويتحمل البرد والخوف والألم علشان يحميهم.
+The idea is that a father does not always express his love through words. Instead, his love is reflected in his actions and everyday sacrifices. He works hard so his children can rest, goes hungry so they can eat, and endures cold, fear, and pain just to keep them safe.
 
-ومن خلال الحكايات دي، بنكتشف إن حاجات كتير بنعتبرها عادية في حياتنا، وراها تضحيات محدش بيشوفها أو بيقدّرها.
+Through these stories, we discover that many of the things we take for granted in our daily lives are actually the result of sacrifices that often go unnoticed and unappreciated.
 
-الفيلم في النهاية مش مجرد حكاية عن تضحية الحيوانات، لكنه انعكاس لعلاقتنا بآبائنا، ودعوة إننا نبص حواليْنا ونقدّر الشخص اللي طول عمره بيحاول يوفرلنا حياة أحسن، من غير ما يستنى مقابل.
+Ultimately, the film is not just a collection of stories about animal fathers and their sacrifices. It is a reflection of our own relationships with our fathers and a reminder to look around, recognize, and appreciate the person who has always tried to give us a better life without expecting anything in return.
 
-الرسالة الأساسية:
+The Main Message:
 
-يمكن تكون اتعودت على كل حاجة أبوك بيعملها علشانك، لدرجة إنك نسيت إنها في الأصل تضحية. شوف أبوك... وقوله شكرًا، النهارده.
+You may have become so used to everything your father does for you that you have forgotten that each of those things is, in fact, a sacrifice.
+
+Look at your father... and tell him thank you, today.
 
 Work Plan : 
 - Got the script.
@@ -22,12 +24,12 @@ Work Plan :
 - Edited the video.
 
 
-Team Members:
+Team Members and Roles :
 - Adham Medhat Abdelsalam Mohamed : Team Leader | AI Film producer | Video Editor
 - Mohamed Osama Mohamed Mahmoud : AI Film producer | Film Script Writer
 - Youssef Mohamed Masoud Mohamed : AI Film producer | Graphic Designer
 - Shahd Nagy Muhammed Nagy : AI Film producer | Voice Over Script Writer
-- Abdurhaman mohamed fawzy Ayed : AI Film producer
+- Abdurhaman Mohamed Fawzy Ayed : AI Film producer
 - Ahmed Salah Mohammed Abokoura 
 
 
@@ -36,6 +38,7 @@ KPIs :
 - Visual Quality
 - Storytelling
 - Emotional Impact
+- Voice Over
 - Production Efficiency	
 - Audio Quality	
 - Final Film Quality
